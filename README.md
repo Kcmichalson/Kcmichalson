@@ -1,3 +1,5 @@
-Repositories are for dweebs.
+Heya. I'm Kc.
 
-(I should probably put that you can get to me at kcmi on Discord if necessary.)
+I mostly do modding stuff and other small personal projects, with a focus on strategy games.
+
+My Discord is kcmi
